@@ -1,0 +1,53 @@
+.messages-section{
+    padding: 1.25rem;
+    font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, 'Helvetica Neue', Arial;
+    color: #222;
+}
+.messages-header h2 {
+    margin: 0 0 0.75rem 0;
+    font-size: 1.25rem;
+    letter-spacing: 0.2px;
+}
+.messages-container {
+    border: 1px solid #e0e0e0;
+    border-radius: 6px;
+    background: #fff;
+    padding: 1rem;
+    min-height: 200px;
+    max-height: 300px;
+    overflow-y: auto;
+}
+.messages-list{
+    list-style: none;
+    margin: 0;
+    padding: 0;
+}
+.messages-list-item {
+    padding: 0.25rem 0;
+    border-bottom: 1px solid #f0f0f3;
+    font-size: 0.9rem;
+    color: #333;
+}
+.clear-btn {
+    margin-top: 1rem;
+    padding: 0.5rem 1rem;
+    border: none;
+    border-radius: 6px;
+    background-color: #2196F3;
+    color: white;
+    cursor: pointer;
+    font-size: 0.9rem;
+    transition: background-color 120ms ease;
+}
+.clear-btn:hover {
+    background-color: #1976D2;
+}
+.clear-btn:focus {
+    outline: none;
+    box-shadow: 0 0 0 3px rgba(33, 150, 243, 0.18);
+}
+@media (max-width: 768px) {
+    .messages-section {
+        padding: 0.75rem;
+    }
+}

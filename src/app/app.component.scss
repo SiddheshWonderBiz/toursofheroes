@@ -1,0 +1,64 @@
+/* Container */
+:host {
+  display: block;
+  font-family: "Segoe UI", Tahoma, Geneva, Verdana, sans-serif;
+  padding: 20px;
+  background-color: #f4f6f9;
+  min-height: 100vh;
+}
+
+/* Title */
+h1 {
+  font-size: 2rem;
+  text-align: center;
+  color: #333;
+  margin-bottom: 1.5rem;
+}
+
+/* Navigation bar */
+nav {
+  display: flex;
+  justify-content: center;
+  gap: 20px;
+  background-color: #1976d2;
+  padding: 12px 0;
+  border-radius: 8px;
+  margin-bottom: 20px;
+}
+
+/* Nav links */
+nav a {
+  color: white;
+  text-decoration: none;
+  font-weight: 500;
+  transition: background-color 0.3s, transform 0.2s;
+  padding: 8px 16px;
+  border-radius: 5px;
+}
+
+/* Hover effect */
+nav a:hover {
+  background-color: #1565c0;
+  transform: scale(1.05);
+}
+
+/* Active link style (Angular adds .active class automatically if you use routerLinkActive) */
+nav a.active {
+  background-color: #0d47a1;
+}
+
+/* Router outlet content spacing */
+router-outlet {
+  display: block;
+  margin-top: 20px;
+}
+
+/* Messages component */
+app-messages {
+  display: block;
+  margin-top: 30px;
+  padding: 10px;
+  background-color: #e3f2fd;
+  border: 1px solid #90caf9;
+  border-radius: 8px;
+}

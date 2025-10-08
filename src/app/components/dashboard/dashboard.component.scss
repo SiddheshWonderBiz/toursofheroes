@@ -1,0 +1,50 @@
+/* Section Title */
+h2 {
+  text-align: center;
+  color: #333;
+  margin-bottom: 1.5rem;
+  font-size: 1.8rem;
+  font-weight: 600;
+}
+
+/* Heroes menu container */
+.heroes-menu {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 15px;
+}
+
+/* Individual hero cards/links */
+.heroes-menu a {
+  display: inline-block;
+  background-color: #1976d2;
+  color: white;
+  text-decoration: none;
+  font-weight: 500;
+  padding: 10px 20px;
+  border-radius: 8px;
+  transition: all 0.3s ease;
+  min-width: 120px;
+  text-align: center;
+  box-shadow: 0 2px 5px rgba(0, 0, 0, 0.15);
+}
+
+/* Hover effect */
+.heroes-menu a:hover {
+  background-color: #1565c0;
+  transform: translateY(-3px);
+  box-shadow: 0 4px 10px rgba(0, 0, 0, 0.2);
+}
+
+/* Responsive adjustments */
+@media (max-width: 600px) {
+  .heroes-menu {
+    flex-direction: column;
+    align-items: center;
+  }
+
+  .heroes-menu a {
+    width: 80%;
+  }
+}

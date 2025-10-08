@@ -1,0 +1,19 @@
+<div class="messages-section" aria-labelledby="messages-heading">
+  <header class="messages-header">
+    <h2 id="messages-heading">Messages</h2>
+    <button class="clear-btn" (click)="messageService.clear()">Clear</button>
+  </header>
+
+  <div class="messages-container" *ngIf="messageService.message.length; else noMessages">
+    <ul class="messages-list" role="list">
+      <li class="messages-list-item" *ngFor="let message of messageService.message">
+        {{message}}
+      </li>
+    </ul>
+  </div>
+
+  <ng-template #noMessages>
+    <div class="no-messages">No messages</div>
+  </ng-template>
+
+</div>

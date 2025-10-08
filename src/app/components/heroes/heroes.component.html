@@ -1,0 +1,16 @@
+<section class="heroes-section" aria-labelledby="heroes-heading">
+  <header class="heroes-header">
+    <h2 id="heroes-heading">My Heroes</h2>
+  </header>
+
+  <div class="heroes-container">
+    <ul class="heroes-list" role="list">
+      <li *ngFor="let Hero of Heroes">
+        <a routerLink="/details/{{ Hero.id }}" class="hero-item">
+          <span class="hero-badge">{{ Hero.id }}</span>
+          <span class="hero-name">{{ Hero.name }}</span>
+        </a>
+      </li>
+    </ul>
+  </div>
+</section>

@@ -1,0 +1,23 @@
+<aside class="hero-details" *ngIf="hero" aria-live="polite">
+  <h3 class="hero-details__title">{{ hero.name | uppercase }} Details</h3>
+
+  <div class="hero-details__row">
+    <span class="hero-details__label">id:</span>
+    <span class="hero-details__value">{{ hero.id }}</span>
+  </div>
+
+  <div class="hero-details__row">
+    <label for="hero-name" class="hero-details__label">Hero name:</label>
+    <input
+      id="hero-name"
+      class="hero-details__input"
+      [(ngModel)]="hero.name"
+      placeholder="name"
+    />
+  </div>
+<div class="hero-details__row">
+    <button type="button" (click)="goBack()" class="back-btn">Back</button>
+
+</div>
+
+</aside>

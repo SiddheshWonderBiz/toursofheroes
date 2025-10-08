@@ -1,0 +1,59 @@
+.hero-details {
+	border: 1px solid #f0f0f3;
+	padding: 0.75rem;
+	border-radius: 8px;
+	background: #ffffff;
+	min-height: 140px;
+}
+
+.hero-details__title {
+	margin: 0 0 0.5rem 0;
+	font-size: 1rem;
+}
+
+.hero-details__row {
+	display: flex;
+	align-items: center;
+	margin: 0.5rem 0;
+}
+
+.hero-details__label {
+	width: 92px;
+	color: #555;
+	font-weight: 600;
+}
+
+.hero-details__value {
+	color: #111;
+}
+
+.hero-details__input {
+	flex: 1;
+	padding: 0.4rem 0.5rem;
+	border-radius: 6px;
+	border: 1px solid #dcdfe6;
+}
+.back-btn {
+    margin-top: 1rem;
+    padding: 0.5rem 1rem;
+    border: none;
+    border-radius: 6px;
+    background-color: #2196F3;
+    color: white;
+    cursor: pointer;
+    font-size: 0.9rem;
+    transition: background-color 120ms ease;
+}
+.back-btn:hover {
+    background-color: #1976D2;
+}
+.back-btn:focus {
+    outline: none;
+    box-shadow: 0 0 0 3px rgba(33, 150, 243, 0.18);
+}
+
+@media (max-width: 768px) {
+    .hero-details {
+		margin-top: 0.75rem;
+	}
+}
